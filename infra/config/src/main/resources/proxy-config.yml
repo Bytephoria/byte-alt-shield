@@ -1,0 +1,18 @@
+# ----------------------------------
+# ByteAltShield - Main Configuration
+# ----------------------------------
+
+settings:
+  # Format engine used to parse and render messages.
+  # Options:
+  #  - MINI_MESSAGE : <gray>, <bold>, <gradient:...>
+  #  - LEGACY_AMPERSAND : &a, &b, &l, etc.
+  serializer: "MINI_MESSAGE"
+
+  # Global connection limit for the server.
+  global-limit: 1
+
+  # The limit will only apply or increase in these servers.
+  allowed-servers:
+    - "survival-01"
+    - "survival-02"
